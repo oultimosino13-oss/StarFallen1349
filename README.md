@@ -4,6 +4,28 @@ Esse é o meu jogo de Game Boy. Eu sempre quis fazer um RPG de cartas dark fanta
 
 Tu é o Aldric, o Ferreiro, de Vila de Ferrugem. Em 1349 a peste levou a mulher e o filho dele, e logo depois uma estrela caiu sobre o castelo do rei. O ferro de Aldemar começou a sangrar e se torcer. O Aldric não acredita em magia, acredita em ferro. Então ele desce pelo porão da catedral pra forjar uma arma capaz de matar o que caiu do céu.
 
+## Screenshots
+
+A tela de título que eu desenhei, com a catedral, o castelo e a estrela caindo:
+
+![Tela de título do STARFALL 1349](screenshots/12-titulo-patch3.png)
+
+Uma batalha no porão da catedral, do jeito que eu quis: carta na mão, intenção do inimigo na tela e uma ação por turno:
+
+![Batalha no Ato 1](screenshots/14-batalha-ato1-fundo.png)
+
+O corredor da Cidade Afogada, um dos atos que eu mais gostei de montar:
+
+![Corredor da Cidade Afogada](screenshots/19-corredor-cidade-afogada.png)
+
+E o Labirinto de Carne Viva, que é exatamente o que o nome promete:
+
+![Corredor do Labirinto de Carne Viva](screenshots/20-corredor-labirinto.png)
+
+No fundo de tudo, a Entidade. Eu quase morri pra ela na minha run vencedora:
+
+![A Entidade, chefão final](screenshots/28-entidade-ato5.png)
+
 ## Como rodar
 
 - **ROM:** abre o `starfall-1349.gbc` em qualquer emulador de Game Boy Color (mGBA, SameBoy, BGB) ou num cartucho flash tipo EverDrive. Roda também no Game Boy original, só que em preto e branco. Eu recomendo o Color, foi pra ele que eu desenhei as paletas.
